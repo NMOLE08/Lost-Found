@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+position: relative;
+background-image: url("/Assets/Background_image.png");
+background-position: center;
+overflow: hidden; 
+font-family: Poppins, sans-serif;
+
+}
+
+.background{
+background-color: black;
+z-index: 1;
+width: 1573px;
+height: 1024px;
+opacity: 0.8;
+position: absolute;
+top: 0;
+left: 0;
+}
+
+header .logo .logo_img #logo{
+    position: absolute;
+    width: 133px;
+height: 133px;
+angle: 0 deg;
+opacity: 1;
+top:-5px;
+left: -20px;
+z-index: 15;
+}
+
+header .report_btn{
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    z-index: 15;
+    background: linear-gradient(180deg, #1BE625 0%, #264D2F 100%);
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+header .report_btn:hover{
+    position: absolute;
+    top: 30px;
+    right: 50px;
+    z-index: 15;
+    background: linear-gradient(180deg, #FFFFFF 0%, #444D48 100%);
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+main{
+    position: absolute;
+
+    color: #FFFFFF;
+    z-index: 15;
+}
+main .heading{
+    position: absolute;
+    width: max-content;
+    opacity: 1;
+    top: 94px;
+    left: 256px;
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 66px;
+    line-height: 1.2;
+    letter-spacing: 2%;
+    background: linear-gradient(180deg, #1BE625 0%, #264D2F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;   
+    padding-top: 16px;
+}
+
+
+main  .upload_icon{
+position: relative;
+top: 112px;
+left: 442px;
+width: 350px;
+height: 250px;
+opacity: 1;
+border-radius: 20px;
+background-color: #ffffff;
+margin-top: 70px;
+}
+main .upload_icon p{
+font-family: Poppins, sans-serif;
+font-weight: 500;
+font-style: Medium;
+font-size: 28px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 2%;
+width: 605px;
+height: 145px;
+angle: 0 deg;
+opacity: 0.34;
+top: 275px;
+left: 44px;
+color: #000000;
+padding: 180px 70px;
+}
+
+#search_btn{
+    position: relative;
+    width: 253px;
+height: 33px;
+angle: 0 deg;
+opacity: 1;
+top: 120px;
+left: 494px;
+background: #07E4F8;
+border: 0px;
+border-radius: 4px;
+}
+
+#search_btn:hover{
+    position: relative;
+    width: 253px;
+height: 33px;
+angle: 0 deg;
+opacity: 1;
+top: 120px;
+left: 494px;
+background: #91f6ff;
+border: 0px;
+border-radius: 4px;
+}
+
+main #upload_btn:hover{
+    position: absolute;
+    opacity: 1;
+    angle: 0 deg;
+    opacity: 1;
+    top: 489px;
+    left: 550px;
+    border-radius: 10px;
+    padding:12px 32px;
+    gap: 10px;
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-style: Medium;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: center;
+    vertical-align: middle;
+    border: none;
+    background: linear-gradient(180deg, #FFFFFF 0%, #444D48 100%);
+    
+    }
+    
+    main #upload_btn{
+        position: absolute;
+        opacity: 1;
+        angle: 0 deg;
+        opacity: 1;
+        top: 489px;
+        left: 550px;
+        border-radius: 10px;
+        padding:12px 32px;
+        gap: 10px;
+        font-family: Poppins, sans-serif;
+        font-weight: 700;
+        font-style: Medium;
+        font-size: 20px;
+        leading-trim: NONE;
+        line-height: 100%;
+        letter-spacing: 2%;
+        text-align: center;
+        vertical-align: middle;
+        border: none;
+        background: linear-gradient(180deg, #22C55E 0%, #16A34A 100%);    
+        }
+
+a{
+   color: black;
+   text-decoration: none;
+}
