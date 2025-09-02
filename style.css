@@ -7,16 +7,18 @@ body{
 position: relative;
 background-image: url("/Assets/Background_image.png");
 background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
 overflow: hidden; 
 font-family: Poppins, sans-serif;
-
+min-height: 100vh;
 }
 
 .background{
 background-color: black;
 z-index: 1;
-width: 1573px;
-height: 1024px;
+width: 100vw;
+height: 100vh;
 opacity: 0.8;
 position: absolute;
 top: 0;
@@ -177,4 +179,353 @@ main #reg_btn{
 a{
     color: black;
     text-decoration: none;
+}
+
+/* Mobile First - Base styles for extra small screens (up to 474px) */
+@media (max-width: 474px) {
+    .background {
+        width: 100vw;
+        height: 100vh;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 60px;
+        height: 60px;
+        top: 10px;
+        left: 10px;
+    }
+    
+    main .heading {
+        top: 80px;
+        left: 20px;
+        font-size: 24px;
+        padding-top: 8px;
+        text-align: center;
+        width: calc(100vw - 40px);
+    }
+    
+    main .ideology {
+        top: 200px;
+        left: 20px;
+        width: calc(100vw - 40px);
+        height: auto;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+    }
+    
+    .buttons {
+        top: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    main #login_btn,
+    main #reg_btn {
+        position: relative;
+        left: auto;
+        width: 200px;
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    
+    main #login_btn:hover,
+    main #reg_btn:hover {
+        left: auto;
+    }
+}
+
+/* xs - Extra small devices (475px and up) */
+@media (min-width: 475px) {
+    .background {
+        width: 100vw;
+        height: 100vh;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 80px;
+        height: 80px;
+        top: 15px;
+        left: 15px;
+    }
+    
+    main .heading {
+        top: 100px;
+        left: 30px;
+        font-size: 28px;
+        padding-top: 10px;
+        text-align: center;
+        width: calc(100vw - 60px);
+    }
+    
+    main .ideology {
+        top: 220px;
+        left: 30px;
+        width: calc(100vw - 60px);
+        height: auto;
+        font-size: 16px;
+        line-height: 24px;
+        text-align: center;
+    }
+    
+    .buttons {
+        top: 320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    main #login_btn,
+    main #reg_btn {
+        position: relative;
+        left: auto;
+        width: 220px;
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+    
+    main #login_btn:hover,
+    main #reg_btn:hover {
+        left: auto;
+    }
+}
+
+/* sm - Small devices (640px and up) */
+@media (min-width: 640px) {
+    header .logo .logo_img #logo {
+        width: 100px;
+        height: 100px;
+        top: 20px;
+        left: 20px;
+    }
+    
+    main .heading {
+        top: 120px;
+        left: 50px;
+        font-size: 36px;
+        padding-top: 12px;
+        text-align: left;
+        width: auto;
+    }
+    
+    main .ideology {
+        top: 250px;
+        left: 50px;
+        width: 500px;
+        height: auto;
+        font-size: 18px;
+        line-height: 26px;
+        text-align: left;
+    }
+    
+    .buttons {
+        top: 350px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+        left: 50px;
+    }
+    
+    main #login_btn,
+    main #reg_btn {
+        position: relative;
+        left: auto;
+        width: 150px;
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+    
+    main #login_btn:hover,
+    main #reg_btn:hover {
+        left: auto;
+    }
+}
+
+/* md - Medium devices (768px and up) */
+@media (min-width: 768px) {
+    header .logo .logo_img #logo {
+        width: 110px;
+        height: 110px;
+        top: 25px;
+        left: 25px;
+    }
+    
+    main .heading {
+        top: 130px;
+        left: 80px;
+        font-size: 42px;
+        padding-top: 14px;
+    }
+    
+    main .ideology {
+        top: 280px;
+        left: 80px;
+        width: 600px;
+        font-size: 20px;
+        line-height: 28px;
+    }
+    
+    .buttons {
+        top: 380px;
+        left: 80px;
+    }
+    
+    main #login_btn,
+    main #reg_btn {
+        width: 160px;
+        font-size: 18px;
+        padding: 12px 28px;
+    }
+}
+
+/* lg - Large devices (1024px and up) */
+@media (min-width: 1024px) {
+    header .logo .logo_img #logo {
+        width: 120px;
+        height: 120px;
+        top: 30px;
+        left: 30px;
+    }
+    
+    main .heading {
+        top: 140px;
+        left: 120px;
+        font-size: 48px;
+        padding-top: 16px;
+    }
+    
+    main .ideology {
+        top: 300px;
+        left: 120px;
+        width: 700px;
+        font-size: 22px;
+        line-height: 30px;
+    }
+    
+    .buttons {
+        top: 400px;
+        left: 120px;
+    }
+    
+    main #login_btn,
+    main #reg_btn {
+        width: 170px;
+        font-size: 19px;
+        padding: 12px 30px;
+    }
+}
+
+/* xl - Extra large devices (1280px and up) */
+@media (min-width: 1280px) {
+    header .logo .logo_img #logo {
+        width: 130px;
+        height: 130px;
+        top: -5px;
+        left: -20px;
+    }
+    
+    main .heading {
+        top: 124px;
+        left: 680px;
+        font-size: 66px;
+        padding-top: 16px;
+    }
+    
+    main .ideology {
+        top: 330px;
+        left: 682px;
+        width: 899px;
+        height: 123px;
+        font-size: 25px;
+        line-height: 35px;
+    }
+    
+    .buttons {
+        top: 432px;
+        left: 0;
+        display: block;
+    }
+    
+    main #login_btn {
+        position: absolute;
+        left: 750px;
+        width: auto;
+        font-size: 20px;
+        padding: 12px 32px;
+    }
+    
+    main #reg_btn {
+        position: absolute;
+        left: 950px;
+        width: auto;
+        font-size: 20px;
+        padding: 12px 32px;
+    }
+    
+    main #login_btn:hover {
+        left: 750px;
+    }
+    
+    main #reg_btn:hover {
+        left: 950px;
+    }
+}
+
+/* 2xl - Extra extra large devices (1536px and up) */
+@media (min-width: 1536px) {
+    .background {
+        width: 100vw;
+        height: 100vh;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 140px;
+        height: 140px;
+        top: -5px;
+        left: -20px;
+    }
+    
+    main .heading {
+        top: 140px;
+        left: 720px;
+        font-size: 72px;
+        padding-top: 18px;
+    }
+    
+    main .ideology {
+        top: 350px;
+        left: 720px;
+        width: 950px;
+        height: 130px;
+        font-size: 28px;
+        line-height: 38px;
+    }
+    
+    .buttons {
+        top: 450px;
+    }
+    
+    main #login_btn {
+        left: 800px;
+        font-size: 22px;
+        padding: 14px 36px;
+    }
+    
+    main #reg_btn {
+        left: 1020px;
+        font-size: 22px;
+        padding: 14px 36px;
+    }
+    
+    main #login_btn:hover {
+        left: 800px;
+    }
+    
+    main #reg_btn:hover {
+        left: 1020px;
+    }
 }

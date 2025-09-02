@@ -7,16 +7,18 @@ body{
 position: relative;
 background-image: url("/Assets/Background_image.png");
 background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
 overflow: hidden; 
 font-family: Poppins, sans-serif;
-
+min-height: 100vh;
 }
 
 .background{
 background-color: black;
 z-index: 1;
-width: 1573px;
-height: 1024px;
+width: 100vw;
+height: 100vh;
 opacity: 0.8;
 position: absolute;
 top: 0;
@@ -220,3 +222,549 @@ main #login_btn:hover{
         color: black;
         text-decoration: none;
     }
+
+/* Mobile First - Base styles for extra small screens (up to 474px) */
+@media (max-width: 474px) {
+    header .logo .logo_img .circle {
+        width: 50px;
+        height: 50px;
+        top: 15px;
+        left: 15px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 40px;
+        height: 40px;
+        top: 5px;
+        left: 5px;
+    }
+    
+    header .tagline #name {
+        font-size: 18px;
+        line-height: 22px;
+        top: 20px;
+        left: 80px;
+    }
+    
+    .tagline #tagline {
+        font-size: 12px;
+        line-height: 16px;
+        top: 45px;
+        left: 80px;
+    }
+    
+    header .reg_btn {
+        top: 20px;
+        right: 15px;
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+    
+    header .reg_btn:hover {
+        top: 20px;
+        right: 15px;
+    }
+    
+    main .heading {
+        width: calc(100vw - 40px);
+        top: 100px;
+        left: 20px;
+        font-size: 32px;
+        text-align: center;
+    }
+    
+    main table {
+        top: 200px;
+        left: 20px;
+        width: calc(100vw - 40px);
+    }
+    
+    main table td {
+        display: block;
+        padding: 10px 0;
+        text-align: left;
+    }
+    
+    main table td input {
+        width: 100%;
+        max-width: 300px;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+    
+    main #login_btn {
+        top: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 200px;
+        font-size: 16px;
+        padding: 12px 24px;
+    }
+    
+    main #login_btn:hover {
+        top: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* xs - Extra small devices (475px and up) */
+@media (min-width: 475px) {
+    header .logo .logo_img .circle {
+        width: 60px;
+        height: 60px;
+        top: 20px;
+        left: 20px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 50px;
+        height: 50px;
+        top: 5px;
+        left: 5px;
+    }
+    
+    header .tagline #name {
+        font-size: 20px;
+        line-height: 24px;
+        top: 25px;
+        left: 100px;
+    }
+    
+    .tagline #tagline {
+        font-size: 14px;
+        line-height: 18px;
+        top: 50px;
+        left: 100px;
+    }
+    
+    header .reg_btn {
+        top: 25px;
+        right: 20px;
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+    
+    header .reg_btn:hover {
+        top: 25px;
+        right: 20px;
+    }
+    
+    main .heading {
+        width: calc(100vw - 60px);
+        top: 120px;
+        left: 30px;
+        font-size: 36px;
+        text-align: center;
+    }
+    
+    main table {
+        top: 220px;
+        left: 30px;
+        width: calc(100vw - 60px);
+    }
+    
+    main table td {
+        display: block;
+        padding: 12px 0;
+    }
+    
+    main table td input {
+        width: 100%;
+        max-width: 350px;
+        padding: 14px;
+        font-size: 16px;
+    }
+    
+    main #login_btn {
+        top: 420px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 220px;
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+    
+    main #login_btn:hover {
+        top: 420px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+/* sm - Small devices (640px and up) */
+@media (min-width: 640px) {
+    header .logo .logo_img .circle {
+        width: 70px;
+        height: 70px;
+        top: 25px;
+        left: 25px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 60px;
+        height: 60px;
+        top: 5px;
+        left: 5px;
+    }
+    
+    header .tagline #name {
+        font-size: 24px;
+        line-height: 28px;
+        top: 30px;
+        left: 120px;
+    }
+    
+    .tagline #tagline {
+        font-size: 16px;
+        line-height: 20px;
+        top: 55px;
+        left: 120px;
+    }
+    
+    header .reg_btn {
+        top: 30px;
+        right: 30px;
+        font-size: 16px;
+        padding: 10px 18px;
+    }
+    
+    header .reg_btn:hover {
+        top: 30px;
+        right: 30px;
+    }
+    
+    main .heading {
+        width: auto;
+        top: 140px;
+        left: 50px;
+        font-size: 48px;
+        text-align: left;
+    }
+    
+    main table {
+        top: 240px;
+        left: 50px;
+        width: 500px;
+    }
+    
+    main table td {
+        display: table-cell;
+        padding: 15px 10px;
+    }
+    
+    main table td input {
+        width: 300px;
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    main #login_btn {
+        top: 440px;
+        left: 200px;
+        transform: none;
+        width: 150px;
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+    
+    main #login_btn:hover {
+        top: 440px;
+        left: 200px;
+        transform: none;
+    }
+}
+
+/* md - Medium devices (768px and up) */
+@media (min-width: 768px) {
+    header .logo .logo_img .circle {
+        width: 80px;
+        height: 80px;
+        top: 30px;
+        left: 30px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 70px;
+        height: 70px;
+        top: 5px;
+        left: 5px;
+    }
+    
+    header .tagline #name {
+        font-size: 28px;
+        line-height: 32px;
+        top: 35px;
+        left: 140px;
+    }
+    
+    .tagline #tagline {
+        font-size: 18px;
+        line-height: 22px;
+        top: 60px;
+        left: 140px;
+    }
+    
+    header .reg_btn {
+        top: 35px;
+        right: 40px;
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+    
+    header .reg_btn:hover {
+        top: 35px;
+        right: 40px;
+    }
+    
+    main .heading {
+        top: 150px;
+        left: 80px;
+        font-size: 56px;
+    }
+    
+    main table {
+        top: 250px;
+        left: 80px;
+        width: 550px;
+    }
+    
+    main table td input {
+        width: 320px;
+        padding: 12px;
+    }
+    
+    main #login_btn {
+        top: 450px;
+        left: 250px;
+        width: 160px;
+        font-size: 18px;
+        padding: 12px 28px;
+    }
+    
+    main #login_btn:hover {
+        top: 450px;
+        left: 250px;
+    }
+}
+
+/* lg - Large devices (1024px and up) */
+@media (min-width: 1024px) {
+    header .logo .logo_img .circle {
+        width: 90px;
+        height: 90px;
+        top: 35px;
+        left: 35px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 80px;
+        height: 80px;
+        top: 5px;
+        left: 5px;
+    }
+    
+    header .tagline #name {
+        font-size: 32px;
+        line-height: 36px;
+        top: 40px;
+        left: 160px;
+    }
+    
+    .tagline #tagline {
+        font-size: 20px;
+        line-height: 24px;
+        top: 65px;
+        left: 160px;
+    }
+    
+    header .reg_btn {
+        top: 40px;
+        right: 50px;
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+    
+    header .reg_btn:hover {
+        top: 40px;
+        right: 50px;
+    }
+    
+    main .heading {
+        top: 160px;
+        left: 120px;
+        font-size: 64px;
+    }
+    
+    main table {
+        top: 260px;
+        left: 120px;
+        width: 600px;
+    }
+    
+    main table td input {
+        width: 330px;
+        padding: 12px;
+    }
+    
+    main #login_btn {
+        top: 460px;
+        left: 300px;
+        width: 170px;
+        font-size: 19px;
+        padding: 12px 30px;
+    }
+    
+    main #login_btn:hover {
+        top: 460px;
+        left: 300px;
+    }
+}
+
+/* xl - Extra large devices (1280px and up) */
+@media (min-width: 1280px) {
+    header .logo .logo_img .circle {
+        width: 94px;
+        height: 88px;
+        top: 11px;
+        left: 21px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 133px;
+        height: 133px;
+        top: -5px;
+        left: -20px;
+    }
+    
+    header .tagline #name {
+        font-size: 36px;
+        line-height: 40px;
+        top: 19px;
+        left: 127px;
+    }
+    
+    .tagline #tagline {
+        font-size: 24px;
+        line-height: 30px;
+        top: 52px;
+        left: 127px;
+    }
+    
+    header .reg_btn {
+        top: 30px;
+        right: 50px;
+        font-size: 18px;
+        padding: 10px 20px;
+    }
+    
+    header .reg_btn:hover {
+        top: 30px;
+        right: 50px;
+    }
+    
+    main .heading {
+        width: 612px;
+        top: 124px;
+        left: 436px;
+        font-size: 86px;
+    }
+    
+    main table {
+        top: 260px;
+        left: 450px;
+    }
+    
+    main table td input {
+        width: 338px;
+    }
+    
+    main #login_btn {
+        top: 489px;
+        left: 594px;
+        width: auto;
+        font-size: 20px;
+        padding: 12px 32px;
+    }
+    
+    main #login_btn:hover {
+        top: 489px;
+        left: 594px;
+    }
+}
+
+/* 2xl - Extra extra large devices (1536px and up) */
+@media (min-width: 1536px) {
+    header .logo .logo_img .circle {
+        width: 110px;
+        height: 110px;
+        top: 15px;
+        left: 25px;
+    }
+    
+    header .logo .logo_img #logo {
+        width: 150px;
+        height: 150px;
+        top: -10px;
+        left: -25px;
+    }
+    
+    header .tagline #name {
+        font-size: 42px;
+        line-height: 46px;
+        top: 25px;
+        left: 150px;
+    }
+    
+    .tagline #tagline {
+        font-size: 28px;
+        line-height: 34px;
+        top: 60px;
+        left: 150px;
+    }
+    
+    header .reg_btn {
+        top: 35px;
+        right: 60px;
+        font-size: 20px;
+        padding: 12px 24px;
+    }
+    
+    header .reg_btn:hover {
+        top: 35px;
+        right: 60px;
+    }
+    
+    main .heading {
+        width: 700px;
+        top: 140px;
+        left: 500px;
+        font-size: 96px;
+    }
+    
+    main table {
+        top: 280px;
+        left: 520px;
+        width: 650px;
+    }
+    
+    main table td input {
+        width: 380px;
+        padding: 14px;
+        font-size: 18px;
+    }
+    
+    main #login_btn {
+        top: 480px;
+        left: 680px;
+        font-size: 22px;
+        padding: 14px 36px;
+    }
+    
+    main #login_btn:hover {
+        top: 480px;
+        left: 680px;
+    }
+}
